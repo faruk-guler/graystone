@@ -1,0 +1,17 @@
+{
+	"fixed": {
+		"file_version": "{{.Info.ProductVersion}}",
+		"product_version": "{{.Info.ProductVersion}}"
+	},
+	"info": {
+		"0000": {
+			"ProductName": "Graystone",
+			"ProductVersion": "{{.Info.ProductVersion}}",
+			"CompanyName": "faruk-guler",
+			"FileDescription": "Graystone",
+			"LegalCopyright": "Copyright 2026 faruk-guler",
+			"OriginalFilename": "Graystone.exe",
+			"Comments": "Terminal, files and tunnels for Linux servers."
+		}
+	}
+}
